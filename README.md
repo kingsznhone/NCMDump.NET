@@ -79,4 +79,12 @@ Each run produces separate `.NET 10.0` and `.NET 11.0` jobs. Reports are written
 
 ## Stargazers over time
 
-[![Stargazers over time](https://starchart.cc/kingsznhone/NCMDump.NET.svg)](https://starchart.cc/kingsznhone/NCMDump.NET)
+## Star History
+
+<a href="https://www.star-history.com/?repos=kingsznhone%2Fncmdump.net&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kingsznhone/ncmdump.net&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kingsznhone/ncmdump.net&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kingsznhone/ncmdump.net&type=date&legend=top-left" />
+ </picture>
+</a>
